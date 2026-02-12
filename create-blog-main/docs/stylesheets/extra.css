@@ -1,0 +1,47 @@
+/* Override Material theme h1 styling */
+.md-content h1 {
+    color: rgb(32, 168, 210);
+    font-size: 20px;
+}
+
+.quiz {
+    width: 50%;
+}
+
+.quiz fieldset {
+    padding-left: 0%;
+}
+
+.quiz button:hover {
+    background-color: rgb(0, 248, 248);
+}
+
+.youtube {
+  color: #EE0F0F;
+}
+
+code.md-code__content {
+    font-size: 15px;
+}
+
+
+.netflix {
+    color: rgb(176, 0, 0)
+}
+
+.md-content h2 {
+    max-width: 300;
+}
+
+
+
+/* add cover image */
+.md-content__inner {
+    display: grid; 
+}
+
+.cover-image {
+    order: -1; 
+    width: 50%;
+    align-self: left;
+}
